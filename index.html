@@ -525,10 +525,8 @@
 
     .steps li {
       counter-increment: step;
-      display: grid;
-      grid-template-columns: 24px 1fr;
-      gap: 11px;
-      align-items: start;
+      position: relative;
+      padding-left: 35px;
       font-size: 0.93rem;
       line-height: 1.5;
       color: var(--text-secondary);
@@ -536,6 +534,9 @@
 
     .steps li::before {
       content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 1px;
       width: 24px;
       height: 24px;
       border-radius: 50%;
@@ -547,7 +548,6 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-top: 1px;
     }
 
     .steps strong {
